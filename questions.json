@@ -1,0 +1,41 @@
+{
+  "heading": "G10How To Write A Formal Email(Writing)",
+  "topics": [
+    {
+      "heading": "How To Write A Formal Email(Writing)",
+      "questions": [
+        {
+          "questionNo": 1,
+          "type": "short",
+          "question": "Create a sentence using the word “Verbiage,” which means - Excessive or unnecessary words; overly wordy or inflated language.",
+          "text_area": "",
+          "answer": ["The report was full of verbiage, making it hard to comprehend."]
+        },
+        {
+          "questionNo": 2,
+          "type": "short",
+          "question": "Create a sentence using the word “Stilted,” which means - Artificial, awkward, or overly formal in expression; lacking natural flow.",
+          "text_area": "",
+          "answer": ["His stilted speech made the audience uncomfortable, as if he were reading from a script."]
+        },
+        {
+          "questionNo": 3,
+          "type": "short",
+          "question": "Create a sentence using the word “Solecism,” which means - A grammatical mistake, or more broadly, a breach of proper etiquette or style.",
+          "text_area": "",
+          "answer": ["Beginning a formal letter with “Hey” is considered a solecism in professional writing."]
+        },
+        {
+          "questionNo": 4,
+          "type": "long",
+          "question": "<b>Imagine you are the Student President of Raymond Public High School. </b><br>Write an email to Principal Richard following up on a proposal you recently submitted regarding changes to the cafeteria menu.<br>(Word limit - 100-120)",
+
+          "text_area": "",
+          "answer": [""]
+        }
+
+
+      ]
+    }
+  ]
+}
